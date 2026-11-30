@@ -17,3 +17,9 @@ Ask us questions through the Issues tab.
 - Understand how to **branch** and open pull requests in Git
 - Learn how to **resolve merge conflicts** without losing work
 - Practice writing clean **Markdown** documentation together
+
+## Meeting Schedule
+| Day | Time | Focus |
+| :--- | :--- | :--- |
+| Monday | 4:00 PM - 5:00 PM | Planning & Drafting |
+| Thursday | 4:00 PM - 5:00 PM | Reviewing PRs |
