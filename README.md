@@ -1,1 +1,13 @@
 # Hortillosa_Antonio_Fa4_cesuim
+
+## About
+This repository is for our branching and merge conflict activity.
+
+## Members
+| Name | Role | GitHub Username |
+| :--- | :--- | :--- |
+| Dirk Allen R. Hortillosa | Repo Owner | [@username1](https://github.com/DirkyHortillosa) |
+| Rudwin Evan M. Antonio | Collaborator | [@username2](https://github.com/remantonio67) |
+
+## Contact
+Ask us questions through the Issues tab.
