@@ -2,6 +2,7 @@
 
 ## About
 This project is for Computer Science 3, Section Cesuim, taught by Sir Kyle.
+We are Grade-9 Cesuim students working together on our Computer Science 3 Git collaboration lab.
 
 ## Members
 | Name | Role | GitHub Username |
