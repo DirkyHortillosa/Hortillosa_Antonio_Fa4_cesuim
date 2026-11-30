@@ -23,3 +23,8 @@ Ask us questions through the Issues tab.
 - Visual Studio Code
 - Google chat
 - facebook chat
+## Meeting Schedule
+| Day | Time | Focus |
+| :--- | :--- | :--- |
+| Monday | 4:00 PM - 5:00 PM | Planning & Drafting |
+| Thursday | 4:00 PM - 5:00 PM | Reviewing PRs |
