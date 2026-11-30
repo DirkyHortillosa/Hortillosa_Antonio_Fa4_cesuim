@@ -17,3 +17,9 @@ Ask us questions through the Issues tab.
 - Understand how to **branch** and open pull requests in Git
 - Learn how to **resolve merge conflicts** without losing work
 - Practice writing clean **Markdown** documentation together
+
+## Tools We Use
+- GitHub Web Interface
+- Visual Studio Code
+- Google chat
+- facebook chat
