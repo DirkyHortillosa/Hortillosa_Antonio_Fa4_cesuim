@@ -3,5 +3,11 @@
 ## About
 This repository is for our branching and merge conflict activity.
 
+## Members
+| Name | Role | GitHub Username |
+| :--- | :--- | :--- |
+| Dirk Allen R. Hortillosa | Repo Owner | [DirkyHortillosa](https://github.com/DirkyHortillosa) |
+| Rudwin Evan M. Antonio | Collaborator | [remantonio67](https://github.com/remantonio67) |
+
 ## Contact
 Ask us questions through the Issues tab.
