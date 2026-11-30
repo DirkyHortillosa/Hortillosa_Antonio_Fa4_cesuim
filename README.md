@@ -1,7 +1,7 @@
 # Hortillosa_Antonio_Fa4_cesuim
 
 ## About
-This repository is for our branching and merge conflict activity.
+We are Grade-9 Cesuim students working together on our Computer Science 3 Git collaboration lab.
 
 ## Members
 | Name | Role | GitHub Username |
