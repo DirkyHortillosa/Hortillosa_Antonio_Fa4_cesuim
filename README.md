@@ -18,6 +18,11 @@ Ask us questions through the Issues tab.
 - Learn how to **resolve merge conflicts** without losing work
 - Practice writing clean **Markdown** documentation together
 
+## Tools We Use
+- GitHub Web Interface
+- Visual Studio Code
+- Google chat
+- facebook chat
 ## Meeting Schedule
 | Day | Time | Focus |
 | :--- | :--- | :--- |
