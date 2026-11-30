@@ -1,7 +1,7 @@
 # Hortillosa_Antonio_Fa4_cesuim
 
 ## About
-This repository is for our branching and merge conflict activity.
+This project is for Computer Science 3, Section Cesuim, taught by Sir Kyle.
 
 ## Members
 | Name | Role | GitHub Username |
