@@ -1,5 +1,13 @@
 # Hortillosa_Antonio_Fa4_cesuim
 
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+
 ## About
 This project is for Computer Science 3, Section Cesuim, taught by Sir Kyle.
 We are Grade-9 Cesuim students working together on our Computer Science 3 Git collaboration lab.
